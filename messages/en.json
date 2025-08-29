@@ -1,0 +1,646 @@
+{
+  "home": {
+    "title": "home",
+    "explore": "Explore"
+  },
+  "login": {
+    "pageTitle": "Login",
+    "breadcrumbs": {
+      "home": "Homepage",
+      "pages": "Pages",
+      "login": "Login"
+    },
+    "form": {
+      "title": "Login",
+      "newCustomer": "New Customer",
+      "description": "Be part of our growing family of new customers! Join us today and unlock a world of exclusive benefits, offers, and personalized experiences.",
+      "registerButton": "Register",
+      "emailPlaceholder": "Username or email address*",
+      "passwordPlaceholder": "Password*",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot your password?",
+      "loginButton": "Login",
+      "errors": {
+        "emailRequired": "Email is required",
+        "invalidEmail": "Invalid email address",
+        "passwordRequired": "Password is required",
+        "passwordLength": "Password must be at least 8 characters",
+        "loginFailed": "Login failed. Please try again."
+      }
+    },
+    "metadata": {
+      "title": "Login || MAYBACH - Multipurpose React Nextjs eCommerce Template",
+      "description": "MAYBACH - Multipurpose React Nextjs eCommerce Template"
+    }
+  },
+  "language": {
+    "ar": "Arabic",
+    "en": "English"
+  },
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "mostSelling": "Most Selling",
+    "specialProducts": "Special Products",
+    "hotProducts": "Hot Products",
+    "trendingProducts": "Trending Products",
+    "recentProducts": "Recent Products",
+    "products": "Products",
+    "blog": "Blog",
+    "more": "More",
+    "viewAllDemos": "View All Demos",
+    "menuHeadingProductsLayout": "Products Layout",
+    "menuHeadingColorsSwatched": "Colors Swatched",
+    "menuHeadingProductsFeatures": "Products Features",
+    "menuHeadingBestSeller": "Best seller",
+    "shopOurTopPicks": "Shop our top picks",
+    "reservedForSpecialOccasions": "Reserved for special occasions",
+    "shopNow": "Shop Now",
+    "aboutUs": "About Us",
+    "contactUs": "Contact Us",
+    "faqs": "FAQs",
+    "termsOfUse": "Terms Of Use",
+    "navAccount": {
+      "profile": "Profile",
+      "login": "Login",
+      "registerPrompt": "Don't have an account?",
+      "register": "Register",
+      "support": "Support"
+    }
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Search...",
+    "noResults": "No products found",
+    "loading": "Searching...",
+    "errors": {
+      "searchFailed": "Search failed, please try again"
+    }
+  },
+  "hero": {
+    "btn_see_more": "See More"
+  },
+  "products": {
+    "title": "Products",
+    "hotSale": "Hot Sale {percentage} OFF",
+    "wishlist": {
+      "added": "Already Wishlisted",
+      "success": "Product added to wishlist",
+      "failed": "Failed to add to wishlist",
+      "add": "Add to wishlist",
+      "alreadyAdded": "In your wishlist"
+    },
+    "compare": {
+      "add": "Compare",
+      "added": "Already compared"
+    },
+    "quickView": "Quick View",
+    "quickAdd": "Quick Add",
+    "addToCart": {
+      "add": "ADD TO CART",
+      "added": "Already Added",
+      "loading": "Loading..."
+    },
+    "price": {
+      "oldPrice": "AED {price}",
+      "currentPrice": "AED {price}"
+    },
+    "out_of_stoke": "Out of stock",
+
+    "filters": {
+      "title": "Filters",
+      "shopSale": "Shop sale items only",
+      "sortBy": "Sort by:",
+      "loading": "Loading..."
+    },
+    "sortingOptions": {
+      "default": "Default",
+      "priceAsc": "Price Ascending",
+      "priceDesc": "Price Descending",
+      "titleAsc": "Title Ascending",
+      "titleDesc": "Title Descending"
+    },
+    "errors": {
+      "fetchProducts": "Failed to fetch products",
+      "fetchCart": "Failed to fetch cart",
+      "productNotFound": "Product not found",
+      "fetchFailed": "Failed to load product details",
+      "paymentMethodsFailed": "Failed to load payment methods"
+    },
+    "loading": "Loading...",
+    "outOfStock": "Out of stock",
+    "reviews": "{count} reviews",
+    "quantity": "Quantity",
+    "cart": {
+      "success": "Product added to cart successfully",
+      "failed": "Failed to add product to cart",
+      "addToCart": "Add to cart",
+      "alreadyAdded": "Already in cart -"
+    },
+    "selectSize": "Please select a size to add to cart",
+    "variants": {
+      "color": "Color",
+      "size": "Size"
+    }
+  },
+  "filterModal": {
+    "title": "Filters",
+    "price": {
+      "title": "Price",
+      "min": "Min price",
+      "max": "Max price"
+    },
+    "size": {
+      "title": "Size",
+      "freeSize": "Free Size"
+    },
+    "color": {
+      "title": "Colors"
+    },
+    "availability": {
+      "title": "Availability",
+      "inStock": "In stock",
+      "outOfStock": "Out of stock",
+      "all": "All"
+    },
+    "reset": "Reset Filters",
+    "errors": {
+      "fetchOptions": "Failed to fetch filter options"
+    }
+  },
+  "filterMeta": {
+    "productsFound": "{count} Products Found",
+    "removeAll": "REMOVE ALL",
+    "availability": {
+      "inStock": "In Stock",
+      "outOfStock": "Out of Stock"
+    }
+  },
+  "categoryPage": {
+    "title": "Category",
+    "breadcrumbs": {
+      "home": "Homepage",
+      "category": "Category"
+    },
+    "errors": {
+      "loadProducts": "Failed to load products"
+    }
+  },
+  "sorting": {
+    "default": "Sort by (Default)",
+    "titleAsc": "Title Ascending",
+    "titleDesc": "Title Descending",
+    "priceAsc": "Price Ascending",
+    "priceDesc": "Price Descending"
+  },
+  "contactUs": {
+    "title": "Contact Us",
+    "heading": "Get In Touch",
+    "subheading": "Use the form below to get in touch with the sales team",
+    "form": {
+      "name": {
+        "placeholder": "Your Name*",
+        "error": "Name is required"
+      },
+      "email": {
+        "placeholder": "Your Email*",
+        "error": {
+          "required": "Email is required",
+          "invalid": "Invalid email address"
+        }
+      },
+      "message": {
+        "placeholder": "Your Message*",
+        "error": "Message is required"
+      },
+      "submit": {
+        "text": "Send message",
+        "success": "Message sent successfully!",
+        "error": {
+          "default": "Something went wrong.",
+          "failed": "Failed to send message, try again."
+        }
+      }
+    },
+    "store_locator": {
+      "title": "Branches"
+    }
+  },
+  "checkout": {
+    "title": "Checkout",
+    "paymentOptions": "Choose payment Option:",
+    "addresses": "Addresses:",
+    "paymentButton": "Payment",
+    "loginPrompt": "Already have an account?",
+    "loginLink": "Login here",
+    "information": "Information",
+    "shoppingCart": "Shopping Cart",
+    "total": "Total",
+    "subTotal": "Sub Total",
+    "coupon_discount": "Discount",
+    "delivery_fees": "Delivery fees",
+    "CheckoutPage": {
+      "metadata": {
+        "title": "Checkout || MAYBACH - Multipurpose React Nextjs eCommerce Template",
+        "description": "MAYBACH - Multipurpose React Nextjs eCommerce Template"
+      },
+      "heading": "Check Out",
+      "breadcrumbs": {
+        "homepage": "Homepage",
+        "shop": "Shop",
+        "viewCart": "View Cart"
+      }
+    },
+    "addressFields": {
+      "firstName": "First Name*",
+      "lastName": "Last Name*",
+      "email": "Email Address*",
+      "phone": "Phone Number*",
+      "country": "Choose Country/Region",
+      "city": "Town/City*",
+      "street": "Street,...",
+      "state": "Choose State",
+      "postalCode": "Postal Code*",
+      "note": "Write note..."
+    },
+    "paymentMethods": {
+      "cash": {
+        "name": "Cash on Delivery",
+        "description": "Pay with cash upon delivery"
+      },
+      "credit": {
+        "name": "Credit Card",
+        "description": "Pay with your credit card"
+      },
+      "paypal": {
+        "name": "PayPal",
+        "description": "Pay securely with PayPal"
+      }
+    },
+    "validation": {
+      "required": "This field is required.",
+      "invalidEmail": "Please enter a valid email address.",
+      "invalidPhone": "Please enter a valid phone number.",
+      "invalidPostalCode": "Please enter a valid postal code.",
+      "minLength": "Please enter at least {min} characters.",
+      "maxLength": "Please enter no more than {max} characters.",
+      "invalidNumber": "Please enter a valid number.",
+      "invalidSelection": "Please select a valid option."
+    },
+    "errors": {
+      "cart": "Failed to fetch cart",
+      "counteries": "Failed to fetch counteries",
+      "paymentMethods": "Failed to fetch payment methods",
+      "addresses": "Failed to fetch addresses",
+      "payment": "Failed to process payment"
+    },
+    "paymentSuccess": {
+      "title": "Payment Successful!",
+      "message": "Thank you for your purchase. Your order has been placed successfully.",
+      "continueShopping": "Continue Shopping",
+      "viewOrders": "View My Orders"
+    },
+    "paymentFailed": {
+      "title": "Payment Failed",
+      "message": "We couldn't process your payment. Please try again or contact support.",
+      "errorCode": "Error Code",
+      "referenceId": "Reference ID",
+      "tryAgain": "Try Again",
+      "contactSupport": "Contact Support"
+    },
+    "submit": "Submit",
+    "loading": "Loading..."
+  },
+  "wishlist": {
+    "pageTitle": "Your Wishlist",
+    "breadcrumbs": {
+      "home": "Homepage",
+      "shop": "Shop",
+      "wishlist": "Wishlist"
+    },
+    "title": "Wish List",
+    "emptyTitle": "Your wishlist is empty",
+    "emptyDescription": "Start adding your favorite products to save them for later!",
+    "exploreProducts": "Explore Products",
+    "remove": "Remove",
+    "viewAll": "View All Wish List",
+    "continueShopping": "Or continue shopping",
+    "sizeColor": "XL/Blue",
+    "errors": {
+      "update": "wishlist updated Successfully!",
+      "removeError": "Failed to remove product from wishlist",
+      "fetchError": "Failed to fetch products"
+    },
+    "loading": "Loading..."
+  },
+  "common": {
+    "homepage": "Homepage",
+    "more": "More"
+  },
+  "cart": {
+    "shop": "Shop",
+    "youMayAlsoLike": "You May Also Like",
+    "shoppingCart": "Shopping Cart",
+    "addToCart": "Add to cart",
+    "alreadyAdded": "Already Added",
+    "freeShippingMessage": "Congratulations! You've got free shipping!",
+    "emptyCart": "Your Cart is empty. Start adding favorite products to cart!",
+    "exploreProducts": "Explore Products",
+    "remove": "Remove",
+    "loading": "Loading...",
+    "subtotal": "Subtotal",
+    "termsAndConditions": "I agree with {terms}",
+    "termsLink": "Terms & Conditions",
+    "viewCart": "View cart",
+    "checkOut": "Check Out",
+    "continueShopping": "Or continue shopping",
+    "coupon_discount": "Discount",
+    "delivery_fees": "Delivery fees",
+    "reference_number": "Reference number",
+    "note": {
+      "title": "Note",
+      "placeholder": "Add special instructions for your order...",
+      "save": "Save",
+      "cancel": "Cancel"
+    },
+    "shipping": {
+      "title": "Estimate shipping rates",
+      "country": "Country/region",
+      "state": "State",
+      "postalCode": "Postal/Zip Code",
+      "calculate": "Calculate"
+    },
+    "coupon": {
+      "title": "Add A Coupon Code",
+      "placeholder": "Discount code",
+      "save": "Save"
+    },
+    "product": {
+      "quantity": "Quantity",
+      "price": "Price"
+    },
+    "cartExpire": "Your cart will expire in",
+    "minutesLeft": "minutes! Please checkout now before your items sell out!",
+    "freeShippingProgress": "Buy {amount} more to get {target}",
+    "freeShipping": "Freeship",
+    "tableHeaders": {
+      "products": "Products",
+      "price": "Price",
+      "quantity": "Quantity",
+      "total": "Total Price"
+    },
+    "discountPlaceholder": "Add voucher discount",
+    "applyCode": "Apply Code",
+    "discounts": {
+      "title": "Discount",
+      "details": "For all orders from {amount}"
+    },
+    "orderSummary": {
+      "title": "Order Summary",
+      "subtotal": "Subtotal",
+      "total": "Total",
+      "terms": "I agree with the {terms}",
+      "termsLink": "terms and conditions",
+      "checkout": "Process To Checkout",
+      "continueShopping": "Or continue shopping"
+    },
+    "orders": {
+      "title": "My Orders",
+      "loading": "Loading...",
+      "empty": "You haven’t placed any orders yet.",
+      "order": "Order",
+      "date": "Date",
+      "status": "Status",
+      "total": "Total",
+      "actions": "Actions",
+      "view": "View"
+    },
+    "sidebar": {
+      "account_details": "Account Details",
+      "orders": "Your Orders",
+      "address": "My Address",
+      "logout": "Logout",
+      "loading": "Loading..."
+    }
+  },
+  "account": {
+    "page": {
+      "title": "My Account",
+      "breadcrumbs": {
+        "home": "Homepage",
+        "pages": "Pages"
+      }
+    },
+    "address": {
+      "btn": {
+        "addNew": "Add A New Address"
+      },
+
+      "form": {
+        "addTitle": "Add a new address",
+        "editTitle": "Edit address",
+        "address": "Address*",
+        "phone": "Phone*",
+        "selectCity": "Select City",
+        "add": "Add",
+        "update": "Update",
+        "cancel": "Cancel"
+      },
+      "validation": {
+        "address": "Address is required",
+        "phone": "Phone is required",
+        "city": "City is required"
+      },
+      "errors": {
+        "load": "Failed to load data",
+        "submit": "Failed to submit address",
+        "delete": "Failed to delete address"
+      },
+      "messages": {
+        "deleted": "Address deleted successfully"
+      },
+      "item": {
+        "title": "Address #{number}",
+        "cityNotFound": "City not found",
+        "delete": "Delete",
+        "edit": "Edit"
+      }
+    },
+    "information": {
+      "title": "Information",
+      "form": {
+        "name": "Full Name*",
+        "email": "Email*",
+        "phone": "Phone*",
+        "update": "Update Account Info",
+        "saving": "Saving..."
+      },
+      "password": {
+        "title": "Change Password",
+        "current": "Current Password*",
+        "new": "New Password*",
+        "confirm": "Confirm Password*",
+        "change": "Change Password"
+      },
+      "errors": {
+        "load": "Failed to load user data",
+        "update": "Failed to update profile",
+        "changePassword": "Failed to change password",
+        "fillBoth": "Please fill out both password fields.",
+        "mismatch": "New password and confirmation do not match."
+      },
+      "messages": {
+        "updated": "Profile updated successfully",
+        "passwordChanged": "Password changed successfully"
+      }
+    },
+    "myAccountPage": {
+      "metadata": {
+        "title": "My Account || MAYBACH - Multipurpose React Nextjs eCommerce Template",
+        "description": "MAYBACH - Multipurpose React Nextjs eCommerce Template"
+      },
+      "heading": "My Account",
+      "breadcrumbs": {
+        "homepage": "Homepage",
+        "pages": "Pages",
+        "myAccount": "My Account"
+      },
+      "sidebarButton": {
+        "toggle": "Toggle sidebar"
+      }
+    }
+  },
+  "footer": {
+    "address": {
+      "headOffice": "Head office: Hamdan Street, P.O. BOX 929, Abu Dhabi, UAE.",
+      "getDirection": "GET DIRECTION",
+      "email": "yateem@emirates.net.ae",
+      "landline": "Landline",
+      "landlineNumber": "02 - 634 4748",
+      "whatsapp": "WhatsApp:",
+      "whatsappNumber": "+971 56 899 5217"
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Sign up for our newsletter and get 10% off your first purchase",
+      "placeholder": "Enter your e-mail",
+      "terms": "By clicking subscribe, you agree to the",
+      "termsLink": "Terms of Service",
+      "privacyLink": "Privacy Policy",
+      "copyright": "©{year}. All Rights Reserved.",
+      "subscribe": "Subscribe"
+    },
+    "footer_links_label": {
+      "legalNotices": "Legal notices",
+      "imprint": "Imprint",
+      "termsConditions": "General Terms and Conditions",
+      "cookieGuideline": "Cookie guideline",
+      "dataProtection": "Data Protection Declaration",
+      "returnPolicy": "Return Policy",
+
+      "customerServices": "Customer Services",
+      "paymentPrices": "Payment & Prices",
+      "shippingInfo": "Shipping information",
+      "storeFinder": "Store Finder",
+      "contactUs": "Contact us"
+    },
+    "errors": {
+      "subscribeFailed": "Failed to subscribe to newsletter",
+      "socialMediaFailed": "Failed to fetch social media links"
+    }
+  },
+
+  "register": {
+    "title": "Register",
+    "alreadyHaveAccount": "Already have an account?",
+    "welcomeBack": "Welcome back. Sign in to access your personalized experience, saved preferences, and more. We're thrilled to have you with us again!",
+    "loginButton": "Login",
+    "form": {
+      "namePlaceholder": "Your Name*",
+      "emailPlaceholder": "Email address*",
+      "phonePlaceholder": "Phone Number*",
+      "passwordPlaceholder": "Password*",
+      "confirmPasswordPlaceholder": "Confirm Password*",
+      "registerButton": "Register",
+      "errors": {
+        "nameRequired": "Name is required",
+        "emailRequired": "Email is required",
+        "invalidEmail": "Invalid email address",
+        "phoneRequired": "Phone number is required",
+        "invalidPhone": "Invalid phone number",
+        "passwordRequired": "Password is required",
+        "passwordLength": "Password must be at least 8 characters",
+        "confirmPassword": "Please confirm your password",
+        "passwordMismatch": "Passwords do not match",
+        "registrationFailed": "Registration failed. Please try again."
+      }
+    },
+    "registerPage": {
+      "metadata": {
+        "title": "Login || MAYBACH - Multipurpose React Nextjs eCommerce Template",
+        "description": "MAYBACH - Multipurpose React Nextjs eCommerce Template"
+      },
+      "heading": "Register",
+      "breadcrumbs": {
+        "homepage": "Homepage",
+        "pages": "Pages",
+        "register": "Register"
+      }
+    }
+  },
+  "storeLocations": {
+    "contact": {
+      "phone": "Phone",
+      "email": "Email",
+      "whatsapp": "WhatsApp"
+    },
+    "errors": {
+      "fetchFailed": "Failed to load store locations"
+    }
+  },
+  "MobileMenu": {
+    "wishlist": "Wishlist",
+    "login": "Login",
+    "needHelp": "Need Help?",
+    "address": "Head office: Hamdan Street, P.O. BOX 929, Abu Dhabi, UAE.",
+    "getDirections": "GET DIRECTION",
+    "loading": "Loading...",
+    "close": "Close",
+    "back": "back"
+  },
+  "ForgotPasswordPage": {
+    "metadata": {
+      "title": "Forgot Password || MAYBACH - Multipurpose React Nextjs eCommerce Template",
+      "description": "MAYBACH - Multipurpose React Nextjs eCommerce Template"
+    },
+    "heading": "Forgot your password",
+    "breadcrumbs": {
+      "homepage": "Homepage",
+      "pages": "Pages",
+      "forgotPassword": "Forgot your password"
+    },
+    "form": {
+      "title": "Reset your password",
+      "description": "We will send you an email to reset your password",
+      "emailPlaceholder": "Email address*",
+      "submitButton": "Submit",
+      "successMessage": "Password reset email sent successfully",
+      "errors": {
+        "emailRequired": "Email is required",
+        "invalidEmail": "Please enter a valid email address",
+        "submissionFailed": "Failed to send reset email. Please try again."
+      },
+      "newCustomer": {
+        "title": "New Customer",
+        "description": "Be part of our growing family of new customers! Join us today and unlock a world of exclusive benefits, offers, and personalized experiences.",
+        "registerButton": "Register"
+      }
+    }
+  },
+  "NotFoundPage": {
+    "oops": "Oops!",
+    "title": "Page Not Found",
+    "description": "The page you're looking for cannot be found. Take a break and try again later",
+    "backToHome": "Back To Homepage"
+  }
+}

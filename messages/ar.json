@@ -1,0 +1,644 @@
+{
+  "home": {
+    "title": "الرئيسية",
+    "explore": "استكشف"
+  },
+  "login": {
+    "pageTitle": "تسجيل الدخول",
+    "breadcrumbs": {
+      "home": "الصفحة الرئيسية",
+      "pages": "الصفحات",
+      "login": "تسجيل الدخول"
+    },
+    "form": {
+      "title": "تسجيل الدخول",
+      "newCustomer": "عميل جديد",
+      "description": "كن جزءًا من عائلتنا المتنامية من العملاء الجدد! انضم إلينا اليوم واستمتع بعالم من المزايا الحصرية والعروض والتجارب الشخصية.",
+      "registerButton": "تسجيل",
+      "emailPlaceholder": "اسم المستخدم أو البريد الإلكتروني*",
+      "passwordPlaceholder": "كلمة المرور*",
+      "rememberMe": "تذكرني",
+      "forgotPassword": "هل نسيت كلمة المرور؟",
+      "loginButton": "تسجيل الدخول",
+      "errors": {
+        "emailRequired": "البريد الإلكتروني مطلوب",
+        "invalidEmail": "بريد إلكتروني غير صالح",
+        "passwordRequired": "كلمة المرور مطلوبة",
+        "passwordLength": "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل",
+        "loginFailed": "فشل تسجيل الدخول. يرجى المحاولة مرة أخرى."
+      }
+    },
+    "metadata": {
+      "title": "تسجيل الدخول || MAYBACH - Multipurpose React Nextjs eCommerce Template",
+      "description": "MAYBACH - Multipurpose React Nextjs eCommerce Template"
+    }
+  },
+  "language": {
+    "ar": "العربية",
+    "en": "الانجليزية"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "shop": "المتجر",
+    "mostSelling": "الأكثر مبيعًا",
+    "specialProducts": "منتجات مميزة",
+    "hotProducts": "منتجات ساخنة",
+    "trendingProducts": "منتجات رائجة",
+    "recentProducts": "أحدث المنتجات",
+    "products": "المنتجات",
+    "blog": "المدونة",
+    "more": "المزيد",
+    "viewAllDemos": "عرض جميع النماذج",
+    "menuHeadingProductsLayout": "تصميمات المنتجات",
+    "menuHeadingColorsSwatched": "ألوان المنتجات",
+    "menuHeadingProductsFeatures": "مميزات المنتجات",
+    "menuHeadingBestSeller": "الأكثر مبيعًا",
+    "shopOurTopPicks": "تسوق مختاراتنا",
+    "reservedForSpecialOccasions": "مخصصة للمناسبات الخاصة",
+    "shopNow": "تسوق الآن",
+    "aboutUs": "من نحن",
+    "contactUs": "اتصل بنا",
+    "faqs": "الأسئلة الشائعة",
+    "termsOfUse": "شروط الاستخدام",
+    "navAccount": {
+      "profile": "الملف الشخصي",
+      "login": "تسجيل الدخول",
+      "registerPrompt": "ليس لديك حساب؟",
+      "register": "تسجيل",
+      "support": "الدعم"
+    }
+  },
+  "search": {
+    "title": "بحث",
+    "placeholder": "ابحث...",
+    "noResults": "لا توجد منتجات",
+    "loading": "جاري البحث...",
+    "errors": {
+      "searchFailed": "فشل البحث، يرجى المحاولة مرة أخرى"
+    }
+  },
+  "hero": {
+    "btn_see_more": "المزيد"
+  },
+  "products": {
+    "title": "المنتجات",
+    "hotSale": "عرض ساخن خصم {percentage}",
+    "wishlist": {
+      "added": "تمت الإضافة للمفضلة",
+      "success": "تمت إضافة المنتج إلى قائمة الرغبات",
+      "failed": "فشل الإضافة إلى قائمة الرغبات",
+      "add": "أضف إلى المفضلة",
+      "alreadyAdded": "في قائمة رغباتك"
+    },
+    "compare": {
+      "add": "مقارنة",
+      "added": "تمت المقارنة"
+    },
+    "quickView": "عرض سريع",
+    "quickAdd": "إضافة سريعة",
+    "addToCart": {
+      "add": "أضف إلى السلة",
+      "added": "تمت الإضافة",
+      "loading": "جاري التحميل..."
+    },
+    "price": {
+      "oldPrice": "AED {price}",
+      "currentPrice": "AED {price}"
+    },
+    "out_of_stoke": "نفذت الكمية",
+    "filters": {
+      "title": "الفلاتر",
+      "shopSale": "تسوق العناصر المعروضة للبيع فقط",
+      "sortBy": "ترتيب حسب:",
+      "loading": "جاري التحميل..."
+    },
+    "loading": "جاري التحميل...",
+    "outOfStock": "غير متوفر",
+    "reviews": "مراجعات {count}",
+    "quantity": "الكمية",
+    "errors": {
+      "productNotFound": "المنتج غير موجود",
+      "fetchFailed": "فشل تحميل تفاصيل المنتج",
+      "paymentMethodsFailed": "فشل تحميل طرق الدفع",
+      "fetchProducts": "فشل جلب المنتجات",
+      "fetchCart": "فشل جلب سلة التسوق"
+    },
+    "cart": {
+      "success": "تمت إضافة المنتج إلى السلة بنجاح",
+      "failed": "فشل إضافة المنتج إلى السلة",
+      "addToCart": "أضف إلى السلة",
+      "alreadyAdded": "موجود في السلة -"
+    },
+    "selectSize": "الرجاء اختيار المقاس لإضافة المنتج إلى السلة",
+    "variants": {
+      "color": "اللون",
+      "size": "المقاس"
+    },
+    "sortingOptions": {
+      "default": "الافتراضي",
+      "priceAsc": "السعر تصاعدياً",
+      "priceDesc": "السعر تنازلياً",
+      "titleAsc": "العنوان تصاعدياً",
+      "titleDesc": "العنوان تنازلياً"
+    }
+  },
+  "filterModal": {
+    "title": "الفلاتر",
+    "price": {
+      "title": "السعر",
+      "min": "أقل سعر",
+      "max": "أعلى سعر"
+    },
+    "size": {
+      "title": "المقاس",
+      "freeSize": "مقاس واحد"
+    },
+    "color": {
+      "title": "الألوان"
+    },
+    "availability": {
+      "title": "التوفر",
+      "inStock": "متوفر",
+      "outOfStock": "غير متوفر",
+      "all": "الكل"
+    },
+    "reset": "إعادة تعيين الفلاتر",
+    "errors": {
+      "fetchOptions": "فشل جلب خيارات التصفية"
+    }
+  },
+  "filterMeta": {
+    "productsFound": "تم العثور على {count} منتج",
+    "removeAll": "إزالة الكل",
+    "availability": {
+      "inStock": "متوفر",
+      "outOfStock": "غير متوفر"
+    }
+  },
+  "categoryPage": {
+    "title": "الفئة",
+    "breadcrumbs": {
+      "home": "الصفحة الرئيسية",
+      "category": "الفئة"
+    },
+    "errors": {
+      "loadProducts": "فشل تحميل المنتجات"
+    }
+  },
+  "sorting": {
+    "default": "الترتيب الافتراضي",
+    "titleAsc": "حسب العنوان تصاعدياً",
+    "titleDesc": "حسب العنوان تنازلياً",
+    "priceAsc": "حسب السعر تصاعدياً",
+    "priceDesc": "حسب السعر تنازلياً"
+  },
+  "contactUs": {
+    "title": "اتصل بنا",
+    "heading": "تواصل معنا",
+    "subheading": "استخدم النموذج أدناه للتواصل مع فريق المبيعات",
+    "form": {
+      "name": {
+        "placeholder": "اسمك*",
+        "error": "الاسم مطلوب"
+      },
+      "email": {
+        "placeholder": "بريدك الإلكتروني*",
+        "error": {
+          "required": "البريد الإلكتروني مطلوب",
+          "invalid": "عنوان بريد إلكتروني غير صالح"
+        }
+      },
+      "message": {
+        "placeholder": "رسالتك*",
+        "error": "الرسالة مطلوبة"
+      },
+      "submit": {
+        "text": "إرسال الرسالة",
+        "success": "تم إرسال الرسالة بنجاح!",
+        "error": {
+          "default": "حدث خطأ ما.",
+          "failed": "فشل إرسال الرسالة، حاول مرة أخرى."
+        }
+      }
+    },
+    "store_locator": {
+      "title": "الفروع"
+    }
+  },
+  "checkout": {
+    "title": "الدفع",
+    "paymentOptions": "اختر طريقة الدفع:",
+    "addresses": "العناوين:",
+    "paymentButton": "دفع",
+    "loginPrompt": "هل لديك حساب بالفعل؟",
+    "loginLink": "سجل الدخول هنا",
+    "information": "معلومات",
+    "shoppingCart": "سلة التسوق",
+    "total": "المجموع الكلى",
+    "subTotal": "المجموع الفرعي",
+    "coupon_discount": "تخفيض",
+    "delivery_fees": "رسوم التوصيل",
+    "CheckoutPage": {
+      "metadata": {
+        "title": "الدفع || موداف - قالب متجر إلكتروني متعدد الأغراض",
+        "description": "موداف - قالب متجر إلكتروني متعدد الأغراض"
+      },
+      "heading": "الدفع",
+      "breadcrumbs": {
+        "homepage": "الصفحة الرئيسية",
+        "shop": "المتجر",
+        "viewCart": "عرض السلة"
+      }
+    },
+    "addressFields": {
+      "firstName": "الاسم الأول*",
+      "lastName": "الاسم الأخير*",
+      "email": "البريد الإلكتروني*",
+      "phone": "رقم الهاتف*",
+      "country": "اختر الدولة/المنطقة",
+      "city": "المدينة*",
+      "street": "الشارع...",
+      "state": "اختر المحافظة",
+      "postalCode": "الرمز البريدي*",
+      "note": "اكتب ملاحظة..."
+    },
+    "paymentMethods": {
+      "cash": {
+        "name": "الدفع عند الاستلام",
+        "description": "ادفع نقداً عند الاستلام"
+      },
+      "credit": {
+        "name": "بطاقة ائتمان",
+        "description": "ادفع باستخدام بطاقة الائتمان"
+      },
+      "paypal": {
+        "name": "باي بال",
+        "description": "ادفع بأمان باستخدام باي بال"
+      }
+    },
+    "paymentSuccess": {
+      "title": "تم الدفع بنجاح!",
+      "message": "شكراً لشرائك. تم تقديم طلبك بنجاح.",
+      "continueShopping": "مواصلة التسوق",
+      "viewOrders": "عرض طلباتي"
+    },
+    "paymentFailed": {
+      "title": "فشل الدفع",
+      "message": "لم نتمكن من معالجة دفعتك. يرجى المحاولة مرة أخرى أو الاتصال بالدعم.",
+      "errorCode": "رمز الخطأ",
+      "referenceId": "رقم المرجع",
+      "tryAgain": "حاول مرة أخرى",
+      "contactSupport": "اتصل بالدعم"
+    },
+    "validation": {
+      "required": "هذا الحقل مطلوب.",
+      "invalidEmail": "يرجى إدخال بريد إلكتروني صالح.",
+      "invalidPhone": "يرجى إدخال رقم هاتف صحيح.",
+      "invalidPostalCode": "يرجى إدخال الرمز البريدي بشكل صحيح.",
+      "minLength": "يرجى إدخال {min} أحرف على الأقل.",
+      "maxLength": "يرجى ألا يتجاوز {max} أحرف.",
+      "invalidNumber": "يرجى إدخال رقم صحيح.",
+      "invalidSelection": "يرجى اختيار قيمة صحيحة.",
+      "phoneTooShort": "يجب أن يتكون رقم الهاتف من 10 أرقام على الأقل"
+    },
+    "submit": "ارسال",
+    "errors": {
+      "cart": "فشل تحميل سلة التسوق",
+      "counteries": "فشل تحميل الدول",
+      "paymentMethods": "فشل تحميل طرق الدفع",
+      "addresses": "فشل تحميل العناوين",
+      "payment": "فشل معالجة الدفع"
+    },
+    "loading": "جاري التحميل..."
+  },
+  "wishlist": {
+    "pageTitle": "قائمة أمنياتك",
+    "breadcrumbs": {
+      "home": "الصفحة الرئيسية",
+      "shop": "المتجر",
+      "wishlist": "قائمة الأمنيات"
+    },
+    "title": "قائمة الأمنيات",
+    "emptyTitle": "قائمة أمنياتك فارغة",
+    "emptyDescription": "ابدأ بإضافة منتجاتك المفضلة لحفظها لوقت لاحق!",
+    "exploreProducts": "استكشف المنتجات",
+    "remove": "إزالة",
+    "viewAll": "عرض كل قائمة الأمنيات",
+    "continueShopping": "أو متابعة التسوق",
+    "sizeColor": "إكس إل/أزرق",
+    "errors": {
+      "update": "تم تحديث قائمة الأمنيات بنجاح!",
+      "removeError": "فشل إزالة المنتج من قائمة الأمنيات",
+      "fetchError": "فشل جلب المنتجات"
+    },
+    "loading": "جاري التحميل..."
+  },
+  "common": {
+    "homepage": "الصفحة الرئيسية"
+  },
+  "cart": {
+    "shop": "المتجر",
+    "youMayAlsoLike": "قد يعجبك أيضًا",
+    "shoppingCart": "سلة التسوق",
+    "addToCart": "أضف إلى السلة",
+    "alreadyAdded": "تمت الإضافة بالفعل",
+    "freeShippingMessage": "تهانينا! لقد حصلت على شحن مجاني!",
+    "emptyCart": "سلة التسوق فارغة. ابدأ بإضافة المنتجات المفضلة إلى السلة!",
+    "exploreProducts": "تصفح المنتجات",
+    "remove": "إزالة",
+    "loading": "جاري التحميل...",
+    "subtotal": "المجموع الفرعي",
+    "termsAndConditions": "أوافق على {terms}",
+    "termsLink": "الشروط والأحكام",
+    "viewCart": "عرض السلة",
+    "checkOut": "الدفع",
+    "continueShopping": "أو متابعة التسوق",
+    "coupon_discount": "تخفيض",
+    "delivery_fees": "رسوم التوصيل",
+    "reference_number": "الرقم المرجعي",
+    "note": {
+      "title": "ملاحظة",
+      "placeholder": "أضف تعليمات خاصة لطلبك...",
+      "save": "حفظ",
+      "cancel": "إلغاء"
+    },
+    "shipping": {
+      "title": "تقدير أسعار الشحن",
+      "country": "البلد/المنطقة",
+      "state": "الولاية",
+      "postalCode": "الرمز البريدي",
+      "calculate": "حساب"
+    },
+    "coupon": {
+      "title": "إضافة كود خصم",
+      "placeholder": "كود الخصم",
+      "save": "حفظ"
+    },
+    "product": {
+      "quantity": "الكمية",
+      "price": "السعر"
+    },
+    "cartExpire": "ستنتهي صلاحية سلة التسوق الخاصة بك خلال",
+    "minutesLeft": "دقيقة! يرجى الدفع الآن قبل نفاد العناصر!",
+    "freeShippingProgress": "اشترِ {amount} أخرى للحصول على {target}",
+    "freeShipping": "شحن مجاني",
+    "tableHeaders": {
+      "products": "المنتجات",
+      "price": "السعر",
+      "quantity": "الكمية",
+      "total": "السعر الإجمالي"
+    },
+    "discountPlaceholder": "أضف كود خصم",
+    "applyCode": "تطبيق الكود",
+    "discounts": {
+      "title": "خصم",
+      "details": "لجميع الطلبات من {amount}"
+    },
+    "orderSummary": {
+      "title": "ملخص الطلب",
+      "subtotal": "المجموع الفرعي",
+      "total": "الإجمالي",
+      "terms": "أوافق على {terms}",
+      "termsLink": "الشروط والأحكام",
+      "checkout": "المتابعة إلى الدفع",
+      "continueShopping": "أو متابعة التسوق"
+    },
+    "orders": {
+      "title": "طلباتي",
+      "loading": "جاري التحميل...",
+      "empty": "لم تقم بأي طلب حتى الآن.",
+      "order": "الطلب",
+      "date": "التاريخ",
+      "status": "الحالة",
+      "total": "الإجمالي",
+      "actions": "الإجراءات",
+      "view": "عرض"
+    },
+    "sidebar": {
+      "account_details": "تفاصيل الحساب",
+      "orders": "طلباتك",
+      "address": "عناويني",
+      "logout": "تسجيل الخروج",
+      "loading": "جاري التحميل..."
+    }
+  },
+  "account": {
+    "page": {
+      "title": "حسابي",
+      "breadcrumbs": {
+        "home": "الصفحة الرئيسية",
+        "pages": "الصفحات"
+      }
+    },
+    "address": {
+      "btn": {
+        "addNew": "أضف عنوانًا جديدًا"
+      },
+
+      "form": {
+        "addTitle": "إضافة عنوان جديد",
+        "editTitle": "تعديل العنوان",
+        "address": "العنوان*",
+        "phone": "رقم الهاتف*",
+        "selectCity": "اختر المدينة",
+        "add": "إضافة",
+        "update": "تحديث",
+        "cancel": "إلغاء"
+      },
+      "validation": {
+        "address": "العنوان مطلوب",
+        "phone": "رقم الهاتف مطلوب",
+        "city": "المدينة مطلوبة"
+      },
+      "errors": {
+        "load": "فشل في تحميل البيانات",
+        "submit": "فشل في إرسال العنوان",
+        "delete": "فشل في حذف العنوان"
+      },
+      "messages": {
+        "deleted": "تم حذف العنوان بنجاح"
+      },
+      "item": {
+        "title": "العنوان رقم {number}",
+        "cityNotFound": "المدينة غير موجودة",
+        "delete": "حذف",
+        "edit": "تعديل"
+      }
+    },
+    "information": {
+      "title": "المعلومات الشخصية",
+      "form": {
+        "name": "الاسم الكامل*",
+        "email": "البريد الإلكتروني*",
+        "phone": "رقم الهاتف*",
+        "update": "تحديث بيانات الحساب",
+        "saving": "جاري الحفظ..."
+      },
+      "password": {
+        "title": "تغيير كلمة المرور",
+        "current": "كلمة المرور الحالية*",
+        "new": "كلمة المرور الجديدة*",
+        "confirm": "تأكيد كلمة المرور*",
+        "change": "تغيير كلمة المرور"
+      },
+      "errors": {
+        "load": "فشل في تحميل البيانات",
+        "update": "فشل في تحديث الملف الشخصي",
+        "changePassword": "فشل في تغيير كلمة المرور",
+        "fillBoth": "يرجى ملء حقول كلمة المرور",
+        "mismatch": "كلمة المرور الجديدة وتأكيدها غير متطابقين"
+      },
+      "messages": {
+        "updated": "تم تحديث البيانات بنجاح",
+        "passwordChanged": "تم تغيير كلمة المرور بنجاح"
+      }
+    },
+    "myAccountPage": {
+      "metadata": {
+        "title": "حسابي || موداف - قالب متجر إلكتروني متعدد الأغراض",
+        "description": "موداف - قالب متجر إلكتروني متعدد الأغراض"
+      },
+      "heading": "حسابي",
+      "breadcrumbs": {
+        "homepage": "الصفحة الرئيسية",
+        "pages": "الصفحات",
+        "myAccount": "حسابي"
+      },
+      "sidebarButton": {
+        "toggle": "تبديل الشريط الجانبي"
+      }
+    }
+  },
+  "footer": {
+    "address": {
+      "headOffice": "المقر الرئيسي: شارع حمدان، صندوق بريد 929، أبو ظبي، الإمارات العربية المتحدة.",
+      "getDirection": "احصل على الاتجاهات",
+      "email": "yateem@emirates.net.ae",
+      "landline": "هاتف أرضي:",
+      "landlineNumber": "02-6344748",
+      "whatsapp": "واتساب:",
+      "whatsappNumber": "971568995217+"
+    },
+    "newsletter": {
+      "title": "النشرة الإخبارية",
+      "description": "اشترك في نشرتنا الإخبارية واحصل على خصم 10% على أول عملية شراء",
+      "placeholder": "أدخل بريدك الإلكتروني",
+      "terms": "بالنقر على اشتراك، فإنك توافق على",
+      "termsLink": "شروط الخدمة",
+      "privacyLink": "سياسة الخصوصية",
+      "copyright": "©{year}. جميع الحقوق محفوظة.",
+      "subscribe": "اشتراك"
+    },
+    "footer_links_label": {
+      "legalNotices": "إشعارات قانونية",
+      "imprint": "البيانات القانونية",
+      "termsConditions": "الشروط والأحكام العامة",
+      "cookieGuideline": "سياسة استخدام ملفات تعريف الارتباط",
+      "dataProtection": "سياسة حماية البيانات",
+      "returnPolicy": "سياسة الإرجاع",
+
+      "customerServices": "خدمة العملاء",
+      "paymentPrices": "الدفع والأسعار",
+      "shippingInfo": "معلومات الشحن",
+      "storeFinder": "البحث عن المتجر",
+      "contactUs": "اتصل بنا"
+    },
+    "errors": {
+      "subscribeFailed": "فشل الاشتراك في النشرة الإخبارية",
+      "socialMediaFailed": "فشل جلب روابط وسائل التواصل الاجتماعي"
+    }
+  },
+  "register": {
+    "title": "تسجيل",
+    "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
+    "welcomeBack": "مرحبًا بعودتك. سجل الدخول للوصول إلى تجربتك الشخصية، التفضيلات المحفوظة، والمزيد. يسعدنا وجودك معنا مرة أخرى!",
+    "loginButton": "تسجيل الدخول",
+    "form": {
+      "namePlaceholder": "اسمك*",
+      "emailPlaceholder": "عنوان البريد الإلكتروني*",
+      "phonePlaceholder": "رقم الهاتف*",
+      "passwordPlaceholder": "كلمة المرور*",
+      "confirmPasswordPlaceholder": "تأكيد كلمة المرور*",
+      "registerButton": "تسجيل",
+      "errors": {
+        "nameRequired": "الاسم مطلوب",
+        "emailRequired": "البريد الإلكتروني مطلوب",
+        "invalidEmail": "عنوان بريد إلكتروني غير صالح",
+        "phoneRequired": "رقم الهاتف مطلوب",
+        "invalidPhone": "رقم هاتف غير صالح",
+        "passwordRequired": "كلمة المرور مطلوبة",
+        "passwordLength": "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل",
+        "confirmPassword": "يرجى تأكيد كلمة المرور",
+        "passwordMismatch": "كلمات المرور غير متطابقة",
+        "registrationFailed": "فشل التسجيل. يرجى المحاولة مرة أخرى."
+      }
+    },
+    "registerPage": {
+      "metadata": {
+        "title": "تسجيل الدخول || موداف - قالب متجر إلكتروني متعدد الأغراض",
+        "description": "موداف - قالب متجر إلكتروني متعدد الأغراض"
+      },
+      "heading": "تسجيل",
+      "breadcrumbs": {
+        "homepage": "الصفحة الرئيسية",
+        "pages": "الصفحات",
+        "register": "تسجيل"
+      }
+    }
+  },
+  "storeLocations": {
+    "contact": {
+      "phone": "الهاتف",
+      "email": "البريد الإلكتروني",
+      "whatsapp": "واتساب"
+    },
+    "errors": {
+      "fetchFailed": "فشل تحميل مواقع المتاجر"
+    }
+  },
+  "MobileMenu": {
+    "wishlist": "قائمة الرغبات",
+    "login": "تسجيل الدخول",
+    "needHelp": "تحتاج مساعدة؟",
+    "address": "المقر الرئيسي: شارع حمدان، صندوق بريد 929، أبو ظبي، الإمارات العربية المتحدة.",
+    "getDirections": "احصل على الاتجاهات",
+    "loading": "جاري التحميل...",
+    "close": "إغلاق",
+    "back": "رجوع"
+  },
+  "ForgotPasswordPage": {
+    "metadata": {
+      "title": "نسيت كلمة المرور || موداف - قالب متجر إلكتروني متعدد الأغراض",
+      "description": "موداف - قالب متجر إلكتروني متعدد الأغراض"
+    },
+    "heading": "نسيت كلمة المرور",
+    "breadcrumbs": {
+      "homepage": "الصفحة الرئيسية",
+      "pages": "الصفحات",
+      "forgotPassword": "نسيت كلمة المرور"
+    },
+    "form": {
+      "title": "إعادة تعيين كلمة المرور",
+      "description": "سنرسل لك بريدًا إلكترونيًا لإعادة تعيين كلمة المرور الخاصة بك",
+      "emailPlaceholder": "البريد الإلكتروني*",
+      "submitButton": "إرسال",
+      "successMessage": "تم إرسال بريد إعادة تعيين كلمة المرور بنجاح",
+      "errors": {
+        "emailRequired": "البريد الإلكتروني مطلوب",
+        "invalidEmail": "الرجاء إدخال بريد إلكتروني صحيح",
+        "submissionFailed": "فشل إرسال بريد إعادة التعيين. يرجى المحاولة مرة أخرى."
+      },
+      "newCustomer": {
+        "title": "عميل جديد",
+        "description": "كن جزءًا من عائلتنا المتنامية من العملاء الجدد! انضم إلينا اليوم واستفد من عالم من المزايا الحصرية والعروض والتجارب الشخصية.",
+        "registerButton": "تسجيل"
+      }
+    }
+  },
+  "NotFoundPage": {
+    "oops": "عذراً!",
+    "title": "الصفحة غير موجودة",
+    "description": "لا يمكن العثور على الصفحة التي تبحث عنها. خذ قسطاً من الراحة ثم حاول مرة أخرى",
+    "backToHome": "العودة للصفحة الرئيسية"
+  }
+}

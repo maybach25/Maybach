@@ -1,0 +1,160 @@
+'use client';
+import { allProducts } from '@/data/products';
+import apiClient from '@/services/apiClient';
+import { openCartModal } from '@/utils/openCartModal';
+import { openWistlistModal } from '@/utils/openWishlist';
+
+import React, { useEffect } from 'react';
+import { useContext, useState } from 'react';
+const dataContext = React.createContext();
+export const useContextElement = () => {
+  return useContext(dataContext);
+};
+
+export default function Context({ children }) {
+  const [cartProducts, setCartProducts] = useState([]);
+  const [wishList, setWishList] = useState([]);
+  const [compareItem, setCompareItem] = useState([1, 2, 3]);
+  const [quickViewItem, setQuickViewItem] = useState(allProducts[0]);
+  const [quickAddItem, setQuickAddItem] = useState(1);
+  const [totalPrice, setTotalPrice] = useState(0);
+  const [updateWishList, setUpdateWishlist] = useState(0);
+  useEffect(() => {
+    const subtotal = cartProducts.reduce((accumulator, product) => {
+      return accumulator + product.quantity * product.price;
+    }, 0);
+    setTotalPrice(subtotal);
+  }, [cartProducts]);
+
+  const isAddedToCartProducts = (id) => {
+    if (cartProducts.filter((elm) => elm.id == id)[0]) {
+      return true;
+    }
+    return false;
+  };
+  const addProductToCart = async (isModal = true) => {
+    try {
+      const { data } = await apiClient.get('/cart');
+      if (data.success) {
+        const transformedProducts = transformProductDataInCart(data.data.items);
+        setCartProducts(transformedProducts);
+      }
+    } catch (error) {
+      console.error('Error fetching cart:', error);
+      // toast.error(error?.response?.data.message || error?.data.message);
+    } finally {
+    }
+    if (isModal) {
+      openCartModal();
+    }
+  };
+
+  const transformProductDataInCart = (apiProducts) => {
+    return apiProducts.map((product) => ({
+      id: product.id,
+      slug: product.slug,
+      product_id: product.product_id,
+      title: product.name,
+      price: product.price,
+      imgSrc: product.image,
+      quantity: product.quantity,
+      options: product.options,
+    }));
+  };
+
+  const updateQuantity = (id, qty) => {
+    if (isAddedToCartProducts(id)) {
+      let item = cartProducts.filter((elm) => elm.product_id == id)[0];
+      let items = [...cartProducts];
+      const itemIndex = items.indexOf(item);
+      item.quantity = qty / 1;
+      items[itemIndex] = item;
+      setCartProducts(items);
+    }
+  };
+
+  const addToWishlist = (id) => {
+    if (!wishList.includes(id)) {
+      setWishList((pre) => [...pre, id]);
+      openWistlistModal();
+    }
+  };
+
+  const removeFromWishlist = (id) => {
+    if (wishList.includes(id)) {
+      setWishList((pre) => [...pre.filter((elm) => elm != id)]);
+    }
+    setUpdateWishlist(wishList + 1);
+  };
+  const addToCompareItem = (id) => {
+    if (!compareItem.includes(id)) {
+      setCompareItem((pre) => [...pre, id]);
+    }
+  };
+  const removeFromCompareItem = (id) => {
+    if (compareItem.includes(id)) {
+      setCompareItem((pre) => [...pre.filter((elm) => elm != id)]);
+    }
+  };
+  const isAddedtoWishlist = (id) => {
+    if (wishList.includes(id)) {
+      return true;
+    }
+    return false;
+  };
+  const isAddedtoCompareItem = (id) => {
+    if (compareItem.includes(id)) {
+      return true;
+    }
+    return false;
+  };
+  useEffect(() => {
+    const items = JSON.parse(localStorage.getItem('cartList'));
+    if (items?.length) {
+      setCartProducts(items);
+    }
+  }, []);
+
+  useEffect(() => {
+    localStorage.setItem('cartList', JSON.stringify(cartProducts));
+  }, [cartProducts]);
+  useEffect(() => {
+    const items = JSON.parse(localStorage.getItem('wishlist'));
+    if (items?.length) {
+      setWishList(items);
+    }
+  }, []);
+
+  useEffect(() => {
+    localStorage.setItem('wishlist', JSON.stringify(wishList));
+  }, [wishList]);
+
+  const contextElement = {
+    cartProducts,
+    setCartProducts,
+    totalPrice,
+    addProductToCart,
+    isAddedToCartProducts,
+    removeFromWishlist,
+    addToWishlist,
+    isAddedtoWishlist,
+    quickViewItem,
+    wishList,
+    setQuickViewItem,
+    quickAddItem,
+    setQuickAddItem,
+    addToCompareItem,
+    isAddedtoCompareItem,
+    removeFromCompareItem,
+    compareItem,
+    setCompareItem,
+    updateQuantity,
+    updateWishList,
+    setUpdateWishlist,
+  };
+  return (
+    <dataContext.Provider value={contextElement}>
+      {children}
+    </dataContext.Provider>
+  );
+}
